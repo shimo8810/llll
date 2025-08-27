@@ -15,3 +15,6 @@ tasks:
   down:
     cmds:
       - docker compose down
+  log:
+    cmds:
+      - docker compose logs -f
