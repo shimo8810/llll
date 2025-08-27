@@ -14,7 +14,7 @@ services:
             - capabilities: [gpu]
 
   open-webui:
-    image: ghcr.io/open-webui/open-webui:main:${WEBUI_DOCKER_TAG-main}
+    image: ghcr.io/open-webui/open-webui:${WEBUI_DOCKER_TAG-main}
     container_name: open-webui
     restart: unless-stopped
     ports:
